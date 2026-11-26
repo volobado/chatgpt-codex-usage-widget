@@ -16,7 +16,7 @@ import subprocess
 import threading
 import time
 
-from .i18n import t
+from .strings import t
 
 
 def codex_command():

@@ -1,6 +1,6 @@
 # Puts a "ChatGPT Codex Usage" shortcut on the desktop (and, with -Startup, into autostart).
-#   powershell -ExecutionPolicy Bypass -File scripts\install.ps1 [-Startup] [-Lang ru]
-param([switch]$Startup, [string]$Lang = "")
+#   powershell -ExecutionPolicy Bypass -File scripts\install.ps1 [-Startup]
+param([switch]$Startup)
 
 $root = Split-Path -Parent $PSScriptRoot
 $pythonw = (Get-Command pythonw.exe -ErrorAction SilentlyContinue).Source
@@ -10,7 +10,6 @@ if (-not (Get-Command codex -ErrorAction SilentlyContinue)) {
 }
 
 $arguments = "`"$root\Codex Usage.pyw`""
-if ($Lang) { $arguments += " --lang $Lang" }
 $shell = New-Object -ComObject WScript.Shell
 $targets = @([Environment]::GetFolderPath("Desktop"))
 if ($Startup) { $targets += [Environment]::GetFolderPath("Startup") }

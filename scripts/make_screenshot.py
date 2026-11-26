@@ -12,7 +12,6 @@ import tkinter as tk
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from codex_usage import widget  # noqa: E402
-from codex_usage.i18n import set_language  # noqa: E402
 
 try:
     from PIL import Image, ImageGrab
@@ -20,7 +19,7 @@ except ImportError:
     sys.exit("This script needs Pillow: pip install pillow")
 
 NOW = int(time.time())
-ACCOUNT = {"type": "chatgpt", "email": "you@example.com", "planType": "plus"}
+ACCOUNT = {"type": "chatgpt", "email": "email@volobado.com", "planType": "plus"}
 LIMITS = {"rateLimits": {
     "limitId": "codex",
     "primary": {"usedPercent": 38, "windowDurationMins": 300, "resetsAt": NOW + 2 * 3600},
@@ -46,7 +45,6 @@ def grab(root):
 
 
 def main():
-    set_language(sys.argv[1] if len(sys.argv) > 1 else "en")
     try:
         import ctypes
         ctypes.windll.shcore.SetProcessDpiAwareness(1)

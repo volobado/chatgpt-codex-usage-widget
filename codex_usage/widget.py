@@ -12,7 +12,7 @@ import threading
 import tkinter as tk
 
 from . import __version__, chrome, theme, tray
-from .i18n import set_language, t
+from .strings import t
 from .source import read_account, recent_tokens
 
 SINGLETON_PORT = 52721
@@ -268,10 +268,8 @@ class Widget:
 def main(argv=None):
     parser = argparse.ArgumentParser(prog="codex-usage-widget",
                                      description="ChatGPT Codex CLI usage widget")
-    parser.add_argument("--lang", choices=("en", "ru"), help="interface language")
     parser.add_argument("--version", action="version", version=__version__)
-    args = parser.parse_args(argv)
-    set_language(args.lang)
+    parser.parse_args(argv)
 
     widget = None
     lock = theme.Singleton(SINGLETON_PORT,

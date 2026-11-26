@@ -17,7 +17,7 @@ burn through the tightest limit.
 - **Pure Python standard library.** No `pip install` of anything: Tkinter for
   the window, `ctypes` for the tray icon and rounded corners.
 - Compact mode, always-on-top pin, hide to tray, remembers its position,
-  refreshes every minute. English and Russian interface.
+  refreshes every minute.
 
 ## Requirements
 
@@ -56,7 +56,6 @@ Or install it as a command: `pip install .` then `codex-usage-widget`.
 
 | | |
 |---|---|
-| `--lang en` / `--lang ru` | Interface language. Default: Windows display language. Also `CODEX_USAGE_LANG`. |
 | `CODEX_USAGE_EFFECTS=0` | Turn off the star-field animation in the title bar. |
 | `CODEX_HOME` | Where Codex keeps its sessions, if not `~/.codex`. |
 
@@ -85,7 +84,7 @@ codex_usage/
   theme.py    palette, star-field title bar, gauge bars, single-instance lock
   tray.py     tray icon drawn as a gauge (Win32 via ctypes)
   chrome.py   rounded corners for the borderless window
-  i18n.py     English and Russian strings
+  strings.py  interface text
 ```
 
 The look is shared with its sibling, [Lagrange - Gemini CLI (agy) Usage](https://github.com/volobado/antigravity-gemini-usage-widget).
