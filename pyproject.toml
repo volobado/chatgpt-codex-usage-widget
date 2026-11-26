@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chatgpt-codex-usage-widget"
+version = "1.0.0"
+description = "ChatGPT Codex Usage: desktop widget with your Codex CLI rate limits (5-hour and weekly), tokens and context depth"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Volo Bado" }]
+keywords = ["codex", "codex-cli", "openai", "chatgpt", "usage", "rate-limits",
+            "quota", "tokens", "context", "widget", "tray", "windows"]
+classifiers = [
+    "Environment :: Win32 (MS Windows)",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+# Standard library only, on purpose.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/volobado/chatgpt-codex-usage-widget"
+Issues = "https://github.com/volobado/chatgpt-codex-usage-widget/issues"
+
+[project.gui-scripts]
+codex-usage-widget = "codex_usage.widget:main"
+
+[tool.setuptools]
+packages = ["codex_usage"]
