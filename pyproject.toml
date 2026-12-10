@@ -9,7 +9,7 @@ description = "ChatGPT Codex Usage: desktop widget with your Codex CLI rate limi
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
-authors = [{ name = "Volo Bado" }]
+authors = [{ name = "Voldemar Bado" }]
 keywords = ["codex", "codex-cli", "openai", "chatgpt", "usage", "rate-limits",
             "quota", "tokens", "context", "widget", "tray", "windows"]
 classifiers = [
